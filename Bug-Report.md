@@ -7,9 +7,9 @@ parameters for e.g., k in `eGTM.__init__`, which denotes the number of grids on 
 However, `numpy.int8` causes an error when `numpy.int8` times `numpy.int8` is thrown.
 
 ```zsh
-python -c 'import numpy;print(numpy.int8(11)*numpy.int8(11))'
+$ python -c 'import numpy;print(numpy.int8(11)*numpy.int8(11))'
 121
-$python -c 'import numpy;print(numpy.int8(12)*numpy.int8(12))'
+$ python -c 'import numpy;print(numpy.int8(12)*numpy.int8(12))'
 -c:1: RuntimeWarning: overflow encountered in byte_scalars
 -112
 $ python -c 'import numpy;print(numpy.int8(12)**2) ' # quite tricky 
